@@ -8,7 +8,7 @@
   "author": "Doug Hoskisson",
   "license": "AGPL-3.0-only",
   "devDependencies": {
-    "ts-loader": "^10.0.0",
+    "ts-loader": "^10.0.1",
     "typescript": "^7.1.2",
     "webpack": "^5.114.4",
     "webpack-cli": "^8.0.0"
